@@ -6,7 +6,7 @@ export default function Quotes() {
           axios.get("/api/quotes").then((response)=> setQuotes(response.data)).catch((err)=> {
             console.log(err)
           })
-        }, [])
+        }, []) 
         
     const [Quotes, setQuotes] = useState([])
   return (
