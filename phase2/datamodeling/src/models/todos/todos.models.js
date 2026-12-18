@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const todoSchema = new mongoose.Schema({
     content: {
-        typeof: String,
+        type: String,
         required: true,
     },
     isComplete : {
