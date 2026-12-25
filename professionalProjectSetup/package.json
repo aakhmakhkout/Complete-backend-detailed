@@ -1,0 +1,32 @@
+{
+  "name": "professionalbackendproject",
+  "version": "1.0.0",
+  "description": "Creating a professional backend project",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "homepage": "https://github.com/aakhmakhkout/Professional-Backend-Project#readme",
+  "bugs": {
+    "url": "https://github.com/aakhmakhkout/Professional-Backend-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aakhmakhkout/Professional-Backend-Project.git"
+  },
+  "license": "ISC",
+  "author": "Noumaan Nabi",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prettier": "^3.10.3"
+  }
+}
